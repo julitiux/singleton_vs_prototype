@@ -18,5 +18,11 @@ public class BeanService {
     this.prototypeBean2 = prototypeBean2;
   }
 
+  public void printBeans() {
+    System.out.println("SingletonBean 1: " + singletonBean1);
+    System.out.println("SingletonBean 2: " + singletonBean2);
 
+    System.out.println("PrototypeBean 1: " + prototypeBean1);
+    System.out.println("PrototypeBean 2: " + prototypeBean2);
+  }
 }
